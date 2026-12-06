@@ -1,12 +1,5 @@
 # Claim Rescue
 
-## Verify before recording (delete this section afterwards)
-
-- [ ] Draft step works in the UI: load **Prior authorization exception**, Analyze, Draft appeal. A letter appears with citations like [Policy p3], and Copy unlocks after all checklist items are ticked. If it fails, remove the letter segment from the demo and say so honestly.
-- [ ] Load the three Apex PDFs. Note the verdict and confidence it actually shows. Confirm the earliest deadline is listed first and the retroactive-authorization clause (Section 4.4) shows as closed. Say only what you see on screen.
-- [ ] Record on the same day you tested, since time-limit status depends on today's date.
-- [ ] Add the demo video link to the top of `README.md`.
-
 ## 2-Minute Demo Script
 
 **Prep:** All sample cases are fictional, text-based synthetic documents with no real patient information, except the Apex packet, which is also a synthetic test artifact. Model: Gemini Flash-Lite (`gemini-3.5-flash-lite`).
