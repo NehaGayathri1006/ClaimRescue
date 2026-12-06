@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "case": "demo-case",
+      "denialReason": true,
+      "policyClause": true,
+      "verdict": false,
+      "hallucinatedQuotesDropped": 0
+    },
+    {
+      "case": "medical-necessity",
+      "denialReason": true,
+      "policyClause": true,
+      "verdict": true,
+      "hallucinatedQuotesDropped": 0
+    },
+    {
+      "case": "prior-auth-exception",
+      "denialReason": true,
+      "policyClause": true,
+      "verdict": true,
+      "hallucinatedQuotesDropped": 0
+    },
+    {
+      "case": "valid-out-of-network",
+      "denialReason": true,
+      "policyClause": true,
+      "verdict": true,
+      "hallucinatedQuotesDropped": 0
+    },
+    {
+      "case": "wrong-coding",
+      "denialReason": true,
+      "policyClause": true,
+      "verdict": true,
+      "hallucinatedQuotesDropped": 0
+    }
+  ],
+  "summary": "Right denial reason: 5/5, Right clause: 5/5, Right verdict: 4/5, Hallucinated quotes: 0"
+}

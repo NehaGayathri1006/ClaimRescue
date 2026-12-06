@@ -1,0 +1,6 @@
+{
+  "denialReason": "prior authorization was not on file",
+  "policyClause": "the plan may review a service without prior authorization when the submitted records document an emergency exception and explain why advance review could not be obtained",
+  "policyPage": 3,
+  "verdict": "human_review"
+}

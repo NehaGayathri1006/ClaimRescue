@@ -1,0 +1,153 @@
+0 verbose cli D:\Program Files\nodejs\node.exe D:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.0
+2 info using node@v24.9.0
+3 silly config load:file:D:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Homingo\.npmrc
+5 silly config load:file:C:\Users\Neha Kasturi\.npmrc
+6 silly config load:file:C:\Users\Neha Kasturi\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install unpdf
+8 verbose argv "install" "unpdf" "--cache" "D:\\Homingo\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\Homingo\.npm-cache\_logs\2026-12-06T06_53_07_274Z-
+10 verbose logfile D:\Homingo\.npm-cache\_logs\2026-12-06T06_53_07_274Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest unpdf@*
+15 silly packumentCache full:https://registry.npmjs.org/unpdf cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/unpdf 339ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/unpdf set size:undefined disposed:false
+18 silly fetch manifest @napi-rs/canvas@^0.1.69 || ^1.0.0
+19 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas 131ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas set size:undefined disposed:false
+22 silly fetch manifest pdfjs-dist@*
+23 silly packumentCache full:https://registry.npmjs.org/pdfjs-dist cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/pdfjs-dist 438ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/pdfjs-dist set size:undefined disposed:false
+26 silly placeDep ROOT unpdf@2.2.3 OK for: claim-rescue@0.1.0 want: *
+27 silly fetch manifest eslint@^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9
+28 silly packumentCache full:https://registry.npmjs.org/eslint cache-miss
+29 silly placeDep ROOT eslint@ REPLACE for: eslint-plugin-import@2.32.0 want: ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9
+30 warn ERESOLVE overriding peer dependency {
+30 warn ERESOLVE   code: 'ERESOLVE',
+30 warn ERESOLVE   edge: {
+30 warn ERESOLVE     type: 'peer',
+30 warn ERESOLVE     name: 'eslint',
+30 warn ERESOLVE     spec: '>=9.0.0',
+30 warn ERESOLVE     from: {
+30 warn ERESOLVE       name: 'eslint-config-next',
+30 warn ERESOLVE       version: '16.5.0',
+30 warn ERESOLVE       location: 'node_modules/eslint-config-next',
+30 warn ERESOLVE       isWorkspace: false,
+30 warn ERESOLVE       dependents: [Array]
+30 warn ERESOLVE     }
+30 warn ERESOLVE   },
+30 warn ERESOLVE   dep: {
+30 warn ERESOLVE     name: 'eslint',
+30 warn ERESOLVE     version: undefined,
+30 warn ERESOLVE     errors: [ [FetchError] ],
+30 warn ERESOLVE     package: {},
+30 warn ERESOLVE     whileInstalling: {
+30 warn ERESOLVE       name: 'eslint-plugin-import',
+30 warn ERESOLVE       version: '2.32.0',
+30 warn ERESOLVE       path: 'D:\\Homingo\\node_modules\\eslint-config-next\\node_modules\\eslint-plugin-import'
+30 warn ERESOLVE     },
+30 warn ERESOLVE     location: 'node_modules/eslint',
+30 warn ERESOLVE     isWorkspace: false,
+30 warn ERESOLVE     dependents: [ [Object] ]
+30 warn ERESOLVE   },
+30 warn ERESOLVE   force: false,
+30 warn ERESOLVE   isMine: false,
+30 warn ERESOLVE   strictPeerDeps: false,
+30 warn ERESOLVE   current: {
+30 warn ERESOLVE     name: 'eslint',
+30 warn ERESOLVE     version: '10.16.0',
+30 warn ERESOLVE     location: 'node_modules/eslint',
+30 warn ERESOLVE     isWorkspace: false,
+30 warn ERESOLVE     dependents: [
+30 warn ERESOLVE       [Object], [Object],
+30 warn ERESOLVE       [Object], [Object],
+30 warn ERESOLVE       [Object], [Object],
+30 warn ERESOLVE       [Object], [Object],
+30 warn ERESOLVE       [Object], [Object],
+30 warn ERESOLVE       [Object]
+30 warn ERESOLVE     ]
+30 warn ERESOLVE   }
+30 warn ERESOLVE }
+31 warn ERESOLVE overriding peer dependency {
+31 warn ERESOLVE   code: 'ERESOLVE',
+31 warn ERESOLVE   edge: {
+31 warn ERESOLVE     type: 'peer',
+31 warn ERESOLVE     name: 'eslint',
+31 warn ERESOLVE     spec: '^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9',
+31 warn ERESOLVE     error: 'INVALID',
+31 warn ERESOLVE     from: {
+31 warn ERESOLVE       name: 'eslint-plugin-import',
+31 warn ERESOLVE       version: '2.32.0',
+31 warn ERESOLVE       location: 'node_modules/eslint-config-next/node_modules/eslint-plugin-import',
+31 warn ERESOLVE       isWorkspace: false,
+31 warn ERESOLVE       dependents: [Array]
+31 warn ERESOLVE     }
+31 warn ERESOLVE   },
+31 warn ERESOLVE   dep: {
+31 warn ERESOLVE     name: 'eslint',
+31 warn ERESOLVE     version: undefined,
+31 warn ERESOLVE     errors: [ [FetchError] ],
+31 warn ERESOLVE     package: {},
+31 warn ERESOLVE     whileInstalling: {
+31 warn ERESOLVE       name: 'eslint-plugin-import',
+31 warn ERESOLVE       version: '2.32.0',
+31 warn ERESOLVE       path: 'D:\\Homingo\\node_modules\\eslint-config-next\\node_modules\\eslint-plugin-import'
+31 warn ERESOLVE     },
+31 warn ERESOLVE     location: 'node_modules/eslint',
+31 warn ERESOLVE     isWorkspace: false,
+31 warn ERESOLVE     dependents: [ [Object] ]
+31 warn ERESOLVE   },
+31 warn ERESOLVE   force: false,
+31 warn ERESOLVE   isMine: false,
+31 warn ERESOLVE   strictPeerDeps: false,
+31 warn ERESOLVE   current: {
+31 warn ERESOLVE     name: 'eslint',
+31 warn ERESOLVE     version: undefined,
+31 warn ERESOLVE     errors: [ [FetchError] ],
+31 warn ERESOLVE     package: {},
+31 warn ERESOLVE     location: 'node_modules/eslint',
+31 warn ERESOLVE     isWorkspace: false,
+31 warn ERESOLVE     dependents: [ [Object], [Object] ]
+31 warn ERESOLVE   }
+31 warn ERESOLVE }
+32 silly placeDep ROOT unpdf@2.2.3 REPLACE for: claim-rescue@0.1.0 want: *
+33 silly fetch manifest eslint-plugin-react-hooks@^7.1.0
+34 silly packumentCache full:https://registry.npmjs.org/eslint-plugin-react-hooks cache-miss
+35 silly fetch manifest typescript-eslint@^8.56.0
+36 silly packumentCache full:https://registry.npmjs.org/typescript-eslint cache-miss
+37 silly placeDep node_modules/eslint-config-next eslint-plugin-react-hooks@ OK for: eslint-config-next@16.5.0 want: ^7.1.0
+38 silly placeDep node_modules/eslint-config-next typescript-eslint@ OK for: eslint-config-next@16.5.0 want: ^8.56.0
+39 verbose type system
+40 verbose stack FetchError: Invalid response body while trying to fetch https://registry.npmjs.org/eslint: ENOENT: no such file or directory, stat 'D:\Homingo\.npm-cache\_cacache\content-v2\sha512\a4\9b\07da65680e67b34ef86dcf6258d17074418418ebf570dd8bc93c0c437261e0cc7f39f2d3d9233a5f0884c20871faec38e898e00ac39fd08df47c12858dec'
+40 verbose stack     at D:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\body.js:170:15
+40 verbose stack     at async Response.json (D:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\body.js:75:17)
+40 verbose stack     at async RegistryFetcher.packument (D:\Program Files\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:98:25)
+40 verbose stack     at async RegistryFetcher.manifest (D:\Program Files\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:128:23)
+40 verbose stack     at async #fetchManifest (D:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1215:20)
+40 verbose stack     at async #nodeFromEdge (D:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1053:19)
+40 verbose stack     at async #buildDepStep (D:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:917:11)
+40 verbose stack     at async Arborist.buildIdealTree (D:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:182:7)
+40 verbose stack     at async Promise.all (index 1)
+40 verbose stack     at async Arborist.reify (D:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:126:5)
+41 error code ENOENT
+42 error syscall stat
+43 error path D:\Homingo\.npm-cache\_cacache\content-v2\sha512\a4\9b\07da65680e67b34ef86dcf6258d17074418418ebf570dd8bc93c0c437261e0cc7f39f2d3d9233a5f0884c20871faec38e898e00ac39fd08df47c12858dec
+44 error errno ENOENT
+45 error enoent Invalid response body while trying to fetch https://registry.npmjs.org/eslint: ENOENT: no such file or directory, stat 'D:\Homingo\.npm-cache\_cacache\content-v2\sha512\a4\9b\07da65680e67b34ef86dcf6258d17074418418ebf570dd8bc93c0c437261e0cc7f39f2d3d9233a5f0884c20871faec38e898e00ac39fd08df47c12858dec'
+46 error enoent This is related to npm not being able to find a file.
+46 error enoent
+47 silly unfinished npm timer reify 1796539989141
+48 silly unfinished npm timer reify:loadTrees 1796539989144
+49 verbose cwd D:\Homingo
+50 verbose os Windows_NT 10.0.26120
+51 verbose node v24.9.0
+52 verbose npm  v11.6.0
+53 verbose exit 1
+54 verbose code 1
+55 error A complete log of this run can be found in: D:\Homingo\.npm-cache\_logs\2026-12-06T06_53_07_274Z-debug-0.log

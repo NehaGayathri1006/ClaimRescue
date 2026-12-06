@@ -1,0 +1,6 @@
+{
+  "denialReason": "submitted code DEMO-OLD does not match the documented service code DEMO-SVC",
+  "policyClause": "For this fictional plan, documented imaging is covered when billed with code DEMO-SVC.",
+  "policyPage": 2,
+  "verdict": "appeal"
+}

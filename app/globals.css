@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+	color-scheme: light;
+	--canvas: #f4f3ef;
+	--surface: #ffffff;
+	--surface-muted: #f8f9f7;
+	--ink: #172522;
+	--muted: #4a5d58;
+	--line: #d7dfdc;
+	--accent: #075a52;
+	--accent-ink: #ffffff;
+	--accent-hover: #06483f;
+	--focus: #167c72;
+	--success-bg: #e8f4ec;
+	--success-ink: #185b39;
+	--warning-bg: #fff3d8;
+	--warning-ink: #674700;
+	--danger-bg: #fcebea;
+	--danger-ink: #852820;
+	--shadow-card: 0 1px 2px rgb(23 37 34 / 5%), 0 5px 16px rgb(23 37 34 / 3%);
+	--font-ui: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		color-scheme: dark;
+		--canvas: #151a19;
+		--surface: #202725;
+		--surface-muted: #262f2d;
+		--ink: #f1f5f3;
+		--muted: #b7c3bf;
+		--line: #3a4743;
+		--accent: #73c9bd;
+		--accent-ink: #102321;
+		--accent-hover: #91dbd0;
+		--focus: #9de3d9;
+		--success-bg: #183c2b;
+		--success-ink: #ace5bf;
+		--warning-bg: #493811;
+		--warning-ink: #ffe4a3;
+		--danger-bg: #4b2421;
+		--danger-ink: #ffb8af;
+		--shadow-card: 0 1px 2px rgb(0 0 0 / 18%), 0 8px 24px rgb(0 0 0 / 12%);
+	}
+}
+
+@theme inline {
+	--color-canvas: var(--canvas);
+	--color-surface: var(--surface);
+	--color-surface-muted: var(--surface-muted);
+	--color-ink: var(--ink);
+	--color-muted: var(--muted);
+	--color-line: var(--line);
+	--color-accent: var(--accent);
+	--color-accent-ink: var(--accent-ink);
+	--color-accent-hover: var(--accent-hover);
+	--color-focus: var(--focus);
+	--color-success-bg: var(--success-bg);
+	--color-success-ink: var(--success-ink);
+	--color-warning-bg: var(--warning-bg);
+	--color-warning-ink: var(--warning-ink);
+	--color-danger-bg: var(--danger-bg);
+	--color-danger-ink: var(--danger-ink);
+	--font-sans: var(--font-ui);
+	--radius-card: 12px;
+	--shadow-card: var(--shadow-card);
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: var(--canvas);
+	color: var(--ink);
+	font-family: var(--font-ui);
+}
+
+::selection {
+	background: color-mix(in srgb, var(--accent) 22%, transparent);
+}
